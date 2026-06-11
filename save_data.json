@@ -1,0 +1,148 @@
+{
+    "health": 100,
+    "hunger": 84.11640000000094,
+    "thirst": 76.17459999999923,
+    "stamina": 100,
+    "temperature": 37.00000384251486,
+    "gold": 333,
+    "inventory": [
+        {
+            "id": "titan_armor",
+            "name": "Siêu Giáp Titan",
+            "count": 1,
+            "type": "armor"
+        },
+        {
+            "id": "dark_dreadblade",
+            "name": "Ma Kiếm Hắc Ám",
+            "count": 1,
+            "type": "weapon"
+        },
+        {
+            "id": "submachine_gun",
+            "name": "Súng Tiểu Liên SMG",
+            "count": 1,
+            "type": "weapon"
+        },
+        {
+            "id": "herb",
+            "name": "Thảo Dược",
+            "count": 140,
+            "type": "resource"
+        },
+        {
+            "id": "food",
+            "name": "Thịt Sói",
+            "count": 233,
+            "type": "consumable"
+        },
+        {
+            "id": "hide",
+            "name": "Da Sói",
+            "count": 112,
+            "type": "resource"
+        },
+        {
+            "id": "stone",
+            "name": "Đá Cuội",
+            "count": 394,
+            "type": "resource"
+        },
+        {
+            "id": "wood",
+            "name": "Gỗ Rừng",
+            "count": 201,
+            "type": "resource"
+        },
+        {
+            "id": "coal",
+            "name": "Than Đá",
+            "count": 68,
+            "type": "resource"
+        },
+        {
+            "id": "water",
+            "name": "Nước Suối",
+            "count": 118,
+            "type": "resource"
+        },
+        {
+            "id": "heat_armor",
+            "name": "Giáp chống nóng",
+            "count": 1,
+            "type": "armor"
+        },
+        {
+            "id": "bone",
+            "name": "Xương Thú",
+            "count": 92,
+            "type": "resource"
+        },
+        {
+            "id": "ore",
+            "name": "Quặng Sắt",
+            "count": 61,
+            "type": "resource"
+        },
+        {
+            "id": "key_fragment_4",
+            "name": "Mảnh Chìa Khóa 4",
+            "count": 9,
+            "type": "key"
+        },
+        {
+            "id": "ultimate_weapon",
+            "name": "Vũ khí tối thượng",
+            "count": 1,
+            "type": "weapon"
+        },
+        {
+            "id": "key_fragment_1",
+            "name": "Mảnh Chìa Khóa 1",
+            "count": 6,
+            "type": "key"
+        },
+        {
+            "id": "key_fragment_2",
+            "name": "Mảnh Chìa Khóa 2",
+            "count": 3,
+            "type": "key"
+        },
+        {
+            "id": "key_fragment_3",
+            "name": "Mảnh Chìa Khóa 3",
+            "count": 1,
+            "type": "key"
+        },
+        {
+            "id": "crude_weapon",
+            "name": "Vũ khí thô sơ",
+            "count": 1,
+            "type": "weapon"
+        },
+        {
+            "id": "metal_weapon",
+            "name": "Kiếm thép",
+            "count": 1,
+            "type": "weapon"
+        }
+    ],
+    "equipped_weapon": "submachine_gun",
+    "equipped_armor": "heat_armor",
+    "key_fragments": [
+        "key_fragment_1",
+        "key_fragment_2",
+        "key_fragment_3",
+        "key_fragment_4"
+    ],
+    "active_quests": [
+        "Tìm Chìa khóa 4 (1/1)"
+    ],
+    "completed_quests": [
+        "Màn 1 hoàn thành",
+        "Màn 2 hoàn thành",
+        "Màn 3 hoàn thành",
+        "Màn 4 hoàn thành"
+    ],
+    "current_level_idx": 0
+}

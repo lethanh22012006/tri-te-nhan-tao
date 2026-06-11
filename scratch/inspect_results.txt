@@ -1,0 +1,26 @@
+
+=== Inspecting assets/Trang_bi ===
+File: download (1).jpg | Size: 154x328 | Common Corner RGB: (130, 95, 73)
+File: download (2).jpg | Size: 300x168 | Common Corner RGB: (2, 2, 2)
+File: download (3).jpg | Size: 131x384 | Common Corner RGB: (140, 140, 140)
+File: download (4).jpg | Size: 225x225 | Common Corner RGB: (229, 229, 229)
+File: download (5).jpg | Size: 225x225 | Common Corner RGB: (255, 255, 255)
+File: download (6).jpg | Size: 300x168 | Common Corner RGB: (14, 187, 7)
+File: download.jpg | Size: 289x174 | Common Corner RGB: (255, 255, 255)
+File: images (1).jpg | Size: 225x225 | Common Corner RGB: (254, 254, 254)
+File: images (2).jpg | Size: 225x225 | Common Corner RGB: (255, 255, 255)
+File: images (3).jpg | Size: 216x233 | Common Corner RGB: (255, 255, 255)
+File: images (4).jpg | Size: 259x194 | Common Corner RGB: (132, 141, 148)
+File: images.png | Size: 225x225 | Common Corner RGB: (255, 255, 255)
+
+=== Inspecting anh/anh giao dien ===
+File: giao dien.png | Size: 1024x1024 | Common Corner RGB: (19, 33, 59)
+File: jump_attack (1).png | Size: 238x326 | Common Corner RGB: (0, 0, 0)
+File: người hướng dẫn màn 1.jpg | Size: 225x225 | Common Corner RGB: (255, 255, 255)
+File: người hướng dẫn màn 2.jpg | Size: 225x225 | Common Corner RGB: (242, 242, 242)
+File: người hướng dẫn màn 3.jpg | Size: 1500x901 | Common Corner RGB: (255, 255, 255)
+File: người hướng dẫn màn 4.jpg | Size: 221x228 | Common Corner RGB: (255, 255, 255)
+File: nhân vật chính.png | Size: 169x346 | Common Corner RGB: (0, 0, 0)
+File: overhead_slash (1).png | Size: 323x310 | Common Corner RGB: (0, 0, 0)
+File: slide_attack.png | Size: 300x263 | Common Corner RGB: (0, 0, 0)
+File: tư thế chém.png | Size: 370x419 | Common Corner RGB: (0, 0, 0)
